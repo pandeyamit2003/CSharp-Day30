@@ -1,0 +1,22 @@
+﻿@model RoleBasedAuthMVC.Models.User
+
+<h2>Register</h2>
+
+<form method="post">
+
+    <input asp-for="Email"
+           placeholder="Email" />
+
+    <br /><br />
+
+    <input asp-for="PasswordHash"
+           type="password"
+           placeholder="Password" />
+
+    <br /><br />
+
+    <button type="submit">
+        Register
+    </button>
+
+</form>

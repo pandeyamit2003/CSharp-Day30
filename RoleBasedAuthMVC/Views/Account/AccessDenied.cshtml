@@ -1,0 +1,23 @@
+﻿<h1 style="color:red">
+    Access Denied
+</h1>
+
+<h3>
+    You are not authorized to access this page.
+</h3>
+
+<h4>
+    Current User:
+    @User.Identity.Name
+</h4>
+
+<h4>
+    Current Role:
+    @User.Claims.FirstOrDefault(
+        x => x.Type ==
+        System.Security.Claims.ClaimTypes.Role)?.Value
+</h4>
+
+<a href="/Home/UserDashboard">
+    Back To Dashboard
+</a>
